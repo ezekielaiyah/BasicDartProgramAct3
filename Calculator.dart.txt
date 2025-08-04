@@ -1,0 +1,14 @@
+void main() {
+  int no1 = 28;
+  int no2 = 10;
+ 
+  int sum = no1 + no2;
+  int diff = no1 - no2;
+  int mul = no1 * no2;
+  double div = no1 / no2;
+
+  print("The sum is $sum");
+  print("The diff is $diff");
+  print("The mul is $mul");
+  print("The div is $div");
+}
